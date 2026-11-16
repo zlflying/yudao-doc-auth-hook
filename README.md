@@ -1,4 +1,4 @@
-鉴权回调拦截脚本
+芋道知识星球鉴权拦截脚本
 
 油猴脚本说明文档，对应文件：[iocoder-auth-hook.user.js](./iocoder-auth-hook.user.js)
 
