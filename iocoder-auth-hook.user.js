@@ -1,8 +1,8 @@
 // ==UserScript==
-// @name         拦截 iocoder 鉴权回调（多路径 + iframe XHR + fetch + 签名重定向）
+// @name         芋道文档最新版免验证阅读
 // @namespace    http://tampermonkey.net/
-// @version      1.7
-// @description  拦截多个鉴权回调路径
+// @version      1.8
+// @description  拦截 iocoder 鉴权回调（多路径 + iframe XHR + fetch + 签名重定向）
 // @match        *://cloud.iocoder.cn/*
 // @match        *://doc.iocoder.cn/*
 // @match        *://svip.iocoder.cn/*
